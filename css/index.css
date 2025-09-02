@@ -1,0 +1,115 @@
+*,*::after,*::before{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "PT Sans Caption", sans-serif;
+    background-color: #F7ECDE;
+}
+h1{
+     font-family: "Pacifico", cursive;
+     position: relative;
+      z-index: 1;
+      font-size: 50px;
+}
+h4{
+     font-family: "Righteous", sans-serif;
+}
+.form{
+    border-block:2px dotted black;
+}
+h1::after{
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    width: 272px;
+    height: 30%;
+    background-color: #FEC260;
+    z-index: -100;
+    transform: translateX(-98%);
+    transition: height 0.5s ease;
+}
+h1:hover::after{
+    height: 60%;
+}
+.form h2{
+    text-align: center;
+    transform:translateY(-18px);
+    font-size: 25px;
+    font-weight: 700;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.btn[type="submit"]{
+    background-color: #e08a00;
+} 
+.btn-visit{
+    background-color: #8A9E23;
+} 
+.ta{
+    background-color: #ffffff;
+}
+
+.form-control:focus {
+    color: #212529;
+    background-color: #fff;
+    border-color: #fece86;
+    outline: 0;
+    box-shadow: 0 0 0 .25rem rgba(253, 145, 13, 0.25);
+}
+span{
+    width:5px;
+    height: 0px;
+    border-radius: 50%;
+    padding:5px 15px;
+    margin-right: 4px;
+    margin-top: 20px;
+}
+span.red{
+    background-color: rgba(255, 0, 0, 0.79);
+}
+span.yellow{
+    background-color: rgba(255, 255, 0, 0.76);
+}
+span.green{
+    background-color: rgba(0, 128, 0, 0.689);
+}
+.ale{
+    position: relative;
+}
+.cicle{
+   position: absolute;
+   top:2px;
+   left: 3px;
+}
+.ale h2{
+    padding-top: 55px;
+    padding-bottom: 25px;
+    font-family: "Bree Serif", serif;
+    font-size: 20px;
+    color:black;
+    text-align: start;
+}
+.ale p{
+    text-align: start;
+    font-family: "PT Sans Caption", sans-serif;
+    line-height: 35px;
+}
+p>i{
+   margin-right: 6px;
+}
+
+div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm){
+    background-color: transparent !important;
+}
+ div:where(.swal2-container) button:where(.swal2-styled):where(.swal2-confirm):hover {
+    background-color: transparent !important;
+}
+.swal2-confirm{
+    background-color: transparent;
+    position: absolute;
+    top:4px;
+    right:2px;
+}

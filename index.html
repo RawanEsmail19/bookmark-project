@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="shortcut icon" href="imgs/bookmark-solid-full.svg" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.min.css
+    " rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    </head>
+<body>
+<div class="container">
+    <h1 class="text-center my-5">Bookmarker</h1>
+    <div class="form py-5">
+        <h2>
+            <i class=" fa solid fa-bookmark"></i>
+            Bookmark your favorite sites
+            <i class=" fa solid fa-bookmark"></i>
+         </h2>
+        <div class="mb-3">
+            <label for="siteName" class="form-label">
+                <i class="fa-solid fa-book-bookmark pe-2"></i>
+                Site Name
+            </label>
+            <input oninput="bookMarkValidation(this)" type="text" class="form-control w-100" id="siteName" placeholder="Bookmark Name">
+         </div>
+         <div>
+            <label for="siteUrl" class="form-label">
+                <i class="fa-solid fa-link pe-2"></i>
+                Site URL
+            </label>
+            <input oninput="bookMarkValidation(this)" type="url" class="form-control w-100" id="siteUrl" placeholder="website URL">
+        </div>  
+        <div class="d-flex justify-content-center">
+           <button type="submit" id="btnSubmit" onclick="addToTable()" class="btn text-white py-1 px-5 mt-4">Submit</button>
+        </div>
+    </div>
+    <div class="mt-4">
+     <table class=" ta table table-striped">
+        <thead>
+            <tr>
+                <td class="text-center">Index</td class="text-center">
+                <td class="text-center">Website Name</td class="text-center">
+                <td class="text-center">Visit</td class="text-center">
+                <td class="text-center">Delete</td>
+            </tr>
+        </thead>
+        <tbody id="rowData">
+        </tbody>
+     </table>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.22.5/dist/sweetalert2.all.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
